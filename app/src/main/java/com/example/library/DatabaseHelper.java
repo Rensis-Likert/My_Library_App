@@ -1,4 +1,4 @@
-package com.example.bookshelf;
+package com.example.library;
 
 import android.content.ContentValues;
 import android.content.Context;

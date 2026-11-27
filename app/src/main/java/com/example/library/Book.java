@@ -1,4 +1,4 @@
-package com.example.bookshelf;
+package com.example.library;
 
 public class Book {
     private int id;
